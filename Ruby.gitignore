@@ -57,6 +57,3 @@ build-iPhoneSimulator/
 
 # Used by RSpec to track status of the latest test
 .rspec_status
-
-# Used in MacOS to store Finder-related information about folders
-.DS_Store
